@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "ampraja",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "275b3f7e-e75b-4e4d-b496-dc0b2cd50211",
+			"database_name": "rajabarbarakseskerenganteng"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
